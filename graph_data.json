@@ -1,0 +1,3260 @@
+[
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Training to Farmers",
+        "scheme_context": "Training to Farmers"
+    },
+    {
+        "source": "Training to Farmers",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Training to Farmers"
+    },
+    {
+        "source": "Training to Farmers",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Rs.300 per farmer for 2 days",
+        "scheme_context": "Training to Farmers"
+    },
+    {
+        "source": "Training to Farmers",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Training to Farmers"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "PREFERENCE_GIVEN_TO",
+        "target": "Small/Marginal farmers",
+        "scheme_context": "Training to Farmers"
+    },
+    {
+        "source": "Training to Farmers",
+        "relationship": "ENSURES_FLOW_TO",
+        "target": "SC/ST farmers",
+        "scheme_context": "Training to Farmers"
+    },
+    {
+        "source": "Training to Farmers",
+        "relationship": "ENSURES_FLOW_TO",
+        "target": "women farmers/women groups",
+        "scheme_context": "Training to Farmers"
+    },
+    {
+        "source": "Training to Farmers",
+        "relationship": "VALID_IN",
+        "target": "Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli, Thoothukudi",
+        "scheme_context": "Training to Farmers"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Production of Foundation and Certified Seeds",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Production of Foundation and Certified Seeds",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Production of Foundation and Certified Seeds",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "PRODUCE",
+        "target": "Foundation and Certified Class seeds",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Foundation and Certified Class seeds",
+        "relationship": "SUPPLIED_TO",
+        "target": "Department",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Production of Foundation and Certified Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Distribution of Nuclear Poly Hedrosis Virus",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "LIMITED_TO",
+        "target": "50% cost of input limited to Rs. 250/- ha.",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RAISES",
+        "target": "Seed farms with Pulses crop",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBJECT_TO",
+        "target": "Availability of funds",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "SC/ST",
+        "relationship": "BENEFIT_PERCENTAGE",
+        "target": "24%",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Farm Women",
+        "relationship": "BENEFIT_PERCENTAGE",
+        "target": "20%",
+        "scheme_context": "Distribution of Nuclear Poly Hedrosis Virus"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of Rhizobium Packets - Oilseeds",
+        "scheme_context": "Distribution of Rhizobium Packets - Oilseeds"
+    },
+    {
+        "source": "Distribution of Rhizobium Packets - Oilseeds",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Distribution of Rhizobium Packets - Oilseeds"
+    },
+    {
+        "source": "Distribution of Rhizobium Packets - Oilseeds",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy of 50% on the cost or Rs.100/-per ha whichever is less",
+        "scheme_context": "Distribution of Rhizobium Packets - Oilseeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Distribution of Rhizobium Packets - Oilseeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Distribution of Rhizobium Packets - Oilseeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Distribution of Rhizobium Packets - Oilseeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Distribution of Rhizobium Packets - Oilseeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Foundation and Certified Class seeds",
+        "scheme_context": "Distribution of Rhizobium Packets - Oilseeds"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Livelihood activities for asset less persons-2012",
+        "scheme_context": "Livelihood activities for asset less persons-2012"
+    },
+    {
+        "source": "Livelihood activities for asset less persons-2012",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Livelihood activities for asset less persons-2012"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "BENEFICIARIES_OF",
+        "target": "Livelihood activities for asset less persons-2012",
+        "scheme_context": "Livelihood activities for asset less persons-2012"
+    },
+    {
+        "source": "Livelihood activities for asset less persons-2012",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Loan assistance to Income Generation activities",
+        "scheme_context": "Livelihood activities for asset less persons-2012"
+    },
+    {
+        "source": "Livelihood activities for asset less persons-2012",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Revolving Fund to Self Help Groups",
+        "scheme_context": "Livelihood activities for asset less persons-2012"
+    },
+    {
+        "source": "Livelihood activities for asset less persons-2012",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy-600/ Ha",
+        "scheme_context": "Livelihood activities for asset less persons-2012"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Infrastructure subsidy for Privately Developed Industrial Estates",
+        "scheme_context": "Infrastructure subsidy for Privately Developed Industrial Estates."
+    },
+    {
+        "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+        "relationship": "BENEFITS",
+        "target": "Farmers",
+        "scheme_context": "Infrastructure subsidy for Privately Developed Industrial Estates."
+    },
+    {
+        "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+        "relationship": "COVERS",
+        "target": "20% of the cost of approved infrastructure items",
+        "scheme_context": "Infrastructure subsidy for Privately Developed Industrial Estates."
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Infrastructure subsidy for Privately Developed Industrial Estates",
+        "scheme_context": "Infrastructure subsidy for Privately Developed Industrial Estates."
+    },
+    {
+        "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+        "relationship": "APPLIED_TO",
+        "target": "SIPCOT",
+        "scheme_context": "Infrastructure subsidy for Privately Developed Industrial Estates."
+    },
+    {
+        "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Infrastructure subsidy for Privately Developed Industrial Estates."
+    },
+    {
+        "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+        "relationship": "LOCATION",
+        "target": "Outside a radius of 30 kms from Chennai City Centre",
+        "scheme_context": "Infrastructure subsidy for Privately Developed Industrial Estates."
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Production of Foundation Seeds",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Production of Foundation Seeds",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE_BENEFIT",
+        "target": "Rs.1000/- per quintal",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy for SC/ST 24%",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy for Farm Women 20%",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Seed farms with Pulses crop",
+        "scheme_context": "Production of Foundation Seeds"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Distribution of Gypsum",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Distribution of Gypsum",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of Gypsum",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Distribution of Gypsum",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "LIMITED_TO",
+        "target": "Rs. 750/- per Ha",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE",
+        "target": "50% on the cost of Material plus transport",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_IF",
+        "target": "raise seed farms with Pulses crop",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Distribution of Gypsum",
+        "relationship": "SUBJECT_TO",
+        "target": "availability of funds",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "SC/ST",
+        "relationship": "BENEFIT_PERCENTAGE",
+        "target": "24%",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Farm Women",
+        "relationship": "BENEFIT_PERCENTAGE",
+        "target": "20%",
+        "scheme_context": "Distribution of Gypsum"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Distribution of manually operated Plant Protection Equipment",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Distribution of manually operated Plant Protection Equipment",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Farmers",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of manually operated Plant Protection Equipment",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Distribution of manually operated Plant Protection Equipment",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "COST",
+        "target": "50% on the cost of equipment or Rs. 800/- whichever is less",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "REQUIREMENT",
+        "target": "Raise seed farms with Pulses crop",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Distribution of manually operated Plant Protection Equipment"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Pipes carrying water from source to field - Pulses ISPOM",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Pipes carrying water from source to field - Pulses ISPOM",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy of 50% cost or Rs.15000 for water carrying pipes",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Pipes carrying water from source to field - Pulses ISPOM",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Pipes carrying water from source to field - Pulses ISPOM",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare Department",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Pipes carrying water from source to field - Pulses ISPOM",
+        "relationship": "ENSURES_FLOW_TO",
+        "target": "24% flow to SC/ST farmers",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Pipes carrying water from source to field - Pulses ISPOM",
+        "relationship": "ENSURES_FLOW_TO",
+        "target": "20% flow to women farmers/women groups",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Pipes carrying water from source to field - Pulses ISPOM"
+    },
+    {
+        "source": "Technology Development Fund",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+    },
+    {
+        "source": "Technology Development Fund",
+        "relationship": "BENEFITS",
+        "target": "Subsidy",
+        "scheme_context": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+    },
+    {
+        "source": "Technology Development Fund",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Manufacturers",
+        "scheme_context": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+    },
+    {
+        "source": "Technology Development Fund",
+        "relationship": "COVERS",
+        "target": "Micro, Small & Medium Manufacturing Sector",
+        "scheme_context": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+    },
+    {
+        "source": "Technology Development Fund",
+        "relationship": "FUNDING_PATTERN",
+        "target": "50% of the project cost",
+        "scheme_context": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+    },
+    {
+        "source": "Technology Development Fund",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Distribution of Rhizobium",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Distribution of Rhizobium",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of Rhizobium",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Distribution of Rhizobium",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "COST_COVERED",
+        "target": "50% on the cost of Rhizobium or Rs.100/- per ha.",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE",
+        "target": "Subsidy",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_IF",
+        "target": "raise seed farms with Pulses crop",
+        "scheme_context": "Distribution of Rhizobium"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Distribution of Soil  Health card"
+    },
+    {
+        "source": "Soil Health Card",
+        "relationship": "DISTRIBUTED_TO",
+        "target": "Farmers",
+        "scheme_context": "Distribution of Soil  Health card"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "OFFERED",
+        "target": "Soil Sample for Testing",
+        "scheme_context": "Distribution of Soil  Health card"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "PAY",
+        "target": "Prescribed Fee of Rs.5/-",
+        "scheme_context": "Distribution of Soil  Health card"
+    },
+    {
+        "source": "Soil Sample",
+        "relationship": "TESTED_FOR",
+        "target": "Macro and Micro Nutrients",
+        "scheme_context": "Distribution of Soil  Health card"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "scheme_context": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+    },
+    {
+        "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+    },
+    {
+        "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "relationship": "BENEFITS",
+        "target": "Manufacturers",
+        "scheme_context": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+    },
+    {
+        "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% of stamp duty and registration charges",
+        "scheme_context": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+    },
+    {
+        "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "All new Micro and Small Enterprises",
+        "scheme_context": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+    },
+    {
+        "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+    },
+    {
+        "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "relationship": "LOCATED_IN",
+        "target": "251 backward blocks",
+        "scheme_context": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Training of Farmers on Pulses Production Technologies",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Training of Farmers on Pulses Production Technologies",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Training of Farmers on Pulses Production Technologies",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Grants",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Training of Farmers on Pulses Production Technologies",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE",
+        "target": "Rs.15000 per batch of 50 farmers",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_IF",
+        "target": "raise seed farms with Pulses crop",
+        "scheme_context": "Training of Farmers on Pulses Production Technologies"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Subsidy on the assessed Value Added Tax (VAT)",
+        "scheme_context": "Subsidy on the assessed Value Added Tax (VAT)"
+    },
+    {
+        "source": "Subsidy on the assessed Value Added Tax (VAT)",
+        "relationship": "BENEFITS",
+        "target": "Manufacturers",
+        "scheme_context": "Subsidy on the assessed Value Added Tax (VAT)"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy on the assessed Value Added Tax (VAT)",
+        "scheme_context": "Subsidy on the assessed Value Added Tax (VAT)"
+    },
+    {
+        "source": "Subsidy on the assessed Value Added Tax (VAT)",
+        "relationship": "REQUIRES",
+        "target": "Eligibility Certificate",
+        "scheme_context": "Subsidy on the assessed Value Added Tax (VAT)"
+    },
+    {
+        "source": "Eligibility Certificate",
+        "relationship": "ISSUED_WITHIN",
+        "target": "one year from the date of commencement of production",
+        "scheme_context": "Subsidy on the assessed Value Added Tax (VAT)"
+    },
+    {
+        "source": "VAT reimbursement claims",
+        "relationship": "SUBMITTED_WITHIN",
+        "target": "one month after completion of each quarter",
+        "scheme_context": "Subsidy on the assessed Value Added Tax (VAT)"
+    },
+    {
+        "source": "Subsidy on the assessed Value Added Tax (VAT)",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Subsidy on the assessed Value Added Tax (VAT)"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Distribution of Certified seeds - Oil Seeds",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Distribution of Certified seeds - Oil Seeds",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of Certified seeds - Oil Seeds",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Distribution of Certified seeds - Oil Seeds",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "COST_COVERED",
+        "target": "50% of the cost of seed or Rs. 1200/- per quintal whichever is less",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Farmers who produce and supply Foundation and Certified Class seeds",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of Certified seeds - Oil Seeds",
+        "scheme_context": "Distribution of Certified seeds - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Incentives",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Department",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Foundation and Certified Seeds",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy of 1000 per quintal",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Certified seeds",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% of the cost of seed (maximum 1200 per quintal)",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Compact Block Demonstration",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% subsidy on the cost of inputs",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Rhizobium Packets",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% subsidy on the cost (maximum 100 per ha)",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Integrated Pest Management Demonstration",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Provision of 22680 towards the cost of inputs",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Gypsum",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% of the cost of material plus transport charges (maximum 750 per ha)",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Plant Protection Equipment",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% subsidy in the cost of equipment",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Training of Farmers",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Provision of 15000 per batch of 50 farmers",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Bio-Pesticides",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% Subsidy (maximum 250 per Ha)",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Weedicides",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% Subsidy (maximum 500 per Ha)",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Water carrying pipes",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% in the cost or maximum of 15,000",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Combined Nutrient Spray for groundnut",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy of 200 per ha",
+        "scheme_context": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Quality Paddy seed Distribution",
+        "scheme_context": "Quality Paddy seed Distribution"
+    },
+    {
+        "source": "Quality Paddy seed Distribution",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "subsidy of 5 per kg of certified paddy seeds",
+        "scheme_context": "Quality Paddy seed Distribution"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Quality Paddy seed Distribution",
+        "scheme_context": "Quality Paddy seed Distribution"
+    },
+    {
+        "source": "Quality Paddy seed Distribution",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare Department",
+        "scheme_context": "Quality Paddy seed Distribution"
+    },
+    {
+        "source": "Quality Paddy seed Distribution",
+        "relationship": "VALIDITY_START_DATE",
+        "target": "2011-08-22",
+        "scheme_context": "Quality Paddy seed Distribution"
+    },
+    {
+        "source": "Quality Paddy seed Distribution",
+        "relationship": "HOW_TO_AVAIL",
+        "target": "Village Level Assistant Agricultural officer",
+        "scheme_context": "Quality Paddy seed Distribution"
+    },
+    {
+        "source": "Quality Paddy seed Distribution",
+        "relationship": "HOW_TO_AVAIL",
+        "target": "Block Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture",
+        "scheme_context": "Quality Paddy seed Distribution"
+    },
+    {
+        "source": "Quality Paddy seed Distribution",
+        "relationship": "HOW_TO_AVAIL",
+        "target": "District Level Joint Director of Agriculture",
+        "scheme_context": "Quality Paddy seed Distribution"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+        "scheme_context": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+    },
+    {
+        "source": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+    },
+    {
+        "source": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+        "relationship": "BENEFITS",
+        "target": "Incentives",
+        "scheme_context": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+    },
+    {
+        "source": "Incentives",
+        "relationship": "QUANTUM_OF",
+        "target": "20% of the area",
+        "scheme_context": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+    },
+    {
+        "source": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Manufacturers",
+        "scheme_context": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "APPLY_TO",
+        "target": "SIPCOT",
+        "scheme_context": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+    },
+    {
+        "source": "Organizing Block Demonstration",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Organizing Block Demonstration",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Organizing Block Demonstration",
+        "relationship": "ASSOCIATED_WITH",
+        "target": "TNAU",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "BENEFICIARIES_OF",
+        "target": "Organizing Block Demonstration",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Organizing Block Demonstration",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Grants",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Organizing Block Demonstration",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "All maize growing farmers",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Organizing Block Demonstration",
+        "relationship": "VALID_IN",
+        "target": "Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli, Thoothukudi",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Small/Marginal farmers",
+        "relationship": "PREFERENCE_GIVEN_TO",
+        "target": "Organizing Block Demonstration",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "SC/ST farmers",
+        "relationship": "FLOW_PERCENTAGE",
+        "target": "24%",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Women farmers/women groups",
+        "relationship": "FLOW_PERCENTAGE",
+        "target": "20%",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Organizing Block  Demonstration through  Department and also  through TNAU"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Generator subsidy",
+        "scheme_context": "Generator subsidy"
+    },
+    {
+        "source": "Generator subsidy",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Generator subsidy"
+    },
+    {
+        "source": "Generator subsidy",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Generator subsidy"
+    },
+    {
+        "source": "Generator subsidy",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Manufacturers",
+        "scheme_context": "Generator subsidy"
+    },
+    {
+        "source": "Generator subsidy",
+        "relationship": "FUNDING_PATTERN",
+        "target": "25% on the cost of the generator sets upto 125 KVA capacity",
+        "scheme_context": "Generator subsidy"
+    },
+    {
+        "source": "Generator subsidy",
+        "relationship": "HOW_TO_AVAIL",
+        "target": "Within six months from the date of purchase of the generator set or date of installation of the generator set, whichever is later.",
+        "scheme_context": "Generator subsidy"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "AMOUNT",
+        "target": "Rs.1000/- per quintal",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Production of Certified Seeds",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RAISES",
+        "target": "Seed Farms with Pulses Crop",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural Officer at the Village Level",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "INTRODUCED_ON",
+        "target": "Introduced On",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "BENEFIT_FROM",
+        "target": "Subsidy",
+        "scheme_context": "Production of Certified Seeds"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Grants",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+        "relationship": "PROVIDES_ASSISTANCE",
+        "target": "Rs.4000/- towards the cost of inputs",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+        "relationship": "PROVIDES_ASSISTANCE",
+        "target": "Rs.4000/- to cover the land with Polythene sheet per ha",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_IF",
+        "target": "produce and supply Foundation and Certified Class seeds to the Department",
+        "scheme_context": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Special capital subsidy for thrust sector enterprises",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "BENEFITS",
+        "target": "Subsidy",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Manufacturers",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "FUNDING_PATTERN",
+        "target": "15% of Plant and Machinery value",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "VALIDITY",
+        "target": "Within one year from the Date of commencement of Production",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Electrical and Electronics Industry",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Leather and Leather goods",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Auto parts and components",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Drugs and Pharmaceuticals",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Solar Energy Equipment",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Gold and Diamond Jewellery for exports",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Pollution Control Equipments",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Sports Goods and Accessories",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Cost effective building material",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Readymade Garments",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Food Processing",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Plastic",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Rubber",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Special capital subsidy for thrust sector enterprises",
+        "relationship": "IDENTIFIED_SECTORS",
+        "target": "Any other industries to be notified by the Government from time to time",
+        "scheme_context": "Special capital subsidy for thrust sector enterprises"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Distribution of Minikits",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Farmers",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of Minikits",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Distribution of Minikits",
+        "relationship": "SPONSORED_BY",
+        "target": "State",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE",
+        "target": "Grants",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Small/Marginal farmers",
+        "relationship": "PREFERENCE_GIVEN_TO",
+        "target": "Distribution of Minikits",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "SC/ST farmers",
+        "relationship": "ENSURED_FLOW",
+        "target": "24%",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Women farmers/women groups",
+        "relationship": "ENSURED_FLOW",
+        "target": "20%",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Maize growing farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy under Distribution of Minikits",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Distribution of Minikits  at free of cost"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "scheme_context": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+    },
+    {
+        "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+    },
+    {
+        "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "50% rebate on stamp duty and registration charges",
+        "scheme_context": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+    },
+    {
+        "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "relationship": "BENEFICIARY",
+        "target": "Manufacturers",
+        "scheme_context": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+    },
+    {
+        "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "relationship": "APPLY_TO",
+        "target": "SIPCOT",
+        "scheme_context": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+    },
+    {
+        "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+    },
+    {
+        "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "relationship": "LOCATION",
+        "target": "Outside a radius of 30 kms from Chennai City Centre",
+        "scheme_context": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+    },
+    {
+        "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Unemployed Youth Employment Generation Programme (UYEGP)"
+    },
+    {
+        "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Unemployed Youth Employment Generation Programme (UYEGP)"
+    },
+    {
+        "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Unemployed Youth Employment Generation Programme (UYEGP)"
+    },
+    {
+        "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Manufacturers",
+        "scheme_context": "Unemployed Youth Employment Generation Programme (UYEGP)"
+    },
+    {
+        "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+        "relationship": "FUNDING_PATTERN",
+        "target": "15% of Project Cost",
+        "scheme_context": "Unemployed Youth Employment Generation Programme (UYEGP)"
+    },
+    {
+        "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Unemployed Youth Employment Generation Programme (UYEGP)"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Department of Agriculture",
+        "relationship": "SUPPLIES",
+        "target": "source seed",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE_TRAINING_FROM",
+        "target": "authorities concerned",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Department of Agriculture",
+        "relationship": "ISSUES",
+        "target": "Certification Tag",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "FOLLOW",
+        "target": "guidelines given by field level functionaries / Seed Certification officers",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Seed Producer",
+        "relationship": "REGISTER",
+        "target": "Seed Farms",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Produce",
+        "relationship": "DECLARED_FIT",
+        "target": "Field Run Produce",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Produce",
+        "relationship": "MUST_SATISFY",
+        "target": "standards of physical/ genetic purity, moisture levels and germination percentage",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Seed Certification Officer",
+        "relationship": "INSPECTS",
+        "target": "produce",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "BEAR_COST_FOR",
+        "target": "transport of the seed to the Seed Processing Unit",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE_PAYMENT_OF",
+        "target": "90% of the Minimum Support Price",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Seed Certification Officer",
+        "relationship": "DRAWS_SAMPLE_FROM",
+        "target": "processed seeds",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Sample",
+        "relationship": "SENT_TO",
+        "target": "Seed Testing Lab",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "REPAY",
+        "target": "entire advance paid if seed lot fails to confirm standards",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Produce",
+        "relationship": "CONSIDERED_AS",
+        "target": "Seed material",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ENTITLED_FOR",
+        "target": "full payment of the cost for seeds",
+        "scheme_context": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Price Preference for Micro and Small Enterprises in Government purchases",
+        "scheme_context": "Price Preference for Micro and Small Enterprises in Government purchases"
+    },
+    {
+        "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+        "relationship": "BENEFITS",
+        "target": "Farmers",
+        "scheme_context": "Price Preference for Micro and Small Enterprises in Government purchases"
+    },
+    {
+        "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Price Preference for Micro and Small Enterprises in Government purchases"
+    },
+    {
+        "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Tender Participation",
+        "scheme_context": "Price Preference for Micro and Small Enterprises in Government purchases"
+    },
+    {
+        "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+        "relationship": "FUNDING_PATTERN",
+        "target": "Upto 15% as provided in the Tamil Nadu Transparency in Tenders Act 1998",
+        "scheme_context": "Price Preference for Micro and Small Enterprises in Government purchases"
+    },
+    {
+        "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Price Preference for Micro and Small Enterprises in Government purchases"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Farmers Training",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Farmers Training",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Farmers Training",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Financial assistance of Rs.5000/-",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Farmers Training",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Farmers Training",
+        "relationship": "TRAINING_FOR",
+        "target": "50 farmers / Agricultural labourers",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Farmers Training"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "SPONSORED_BY",
+        "target": "State Govt",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare Department",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "BENEFITS",
+        "target": "Subsidy",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "AMOUNT",
+        "target": "1560/-",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Farmers",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Demonstration for popularizing new crops/varieties",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Diversification of production systems",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Dryland Horticulture",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Agro Forestry",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Household production system",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "INM",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "IPM",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Fodder development",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Organic farming",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Multiple cropping",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Improved inter cropping seed village concept",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Fisheries development",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Sericulture",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Backyard poultry",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Livestock management",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farm Production System and micro enterprises",
+        "relationship": "INCLUDES",
+        "target": "Micro enterprises",
+        "scheme_context": "Farm Production System and micro enterprises - Sponsored By State Govt"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Waiver of Earnest Money Deposit",
+        "scheme_context": "Waiver of Earnest Money Deposit for participation in Tenders"
+    },
+    {
+        "source": "Waiver of Earnest Money Deposit",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Waiver of Earnest Money Deposit for participation in Tenders"
+    },
+    {
+        "source": "Waiver of Earnest Money Deposit",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Waiver of Earnest Money Deposit for participation in Tenders"
+    },
+    {
+        "source": "Waiver of Earnest Money Deposit",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Waiver of Earnest Money Deposit for participation in Tenders"
+    },
+    {
+        "source": "Waiver of Earnest Money Deposit",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Waiver of Earnest Money Deposit for participation in Tenders"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Distribution of Certified Seeds of maize",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "BENEFITS",
+        "target": "Farmers",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of Certified Seeds of maize",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Coimbatore",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Dindigul",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Erode",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Dharmapuri",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Krishnagiri",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Namakkal",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Perambalur",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Virudhunagar",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Theni",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Villupuram",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Vellore",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Salem",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Pudukkottai",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Madurai",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Sivagangai",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Trichy",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Tirunelveli",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "LOCATED_IN",
+        "target": "Thoothukudi",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "PREFERENCE_GIVEN_TO",
+        "target": "Small/Marginal farmers",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "FLOW_TO",
+        "target": "SC/ST farmers",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Distribution of Certified Seeds of maize",
+        "relationship": "FLOW_TO",
+        "target": "women farmers/women groups",
+        "scheme_context": "Distribution of Certified  Seeds of maize"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Subsidy on the cost of Patent Registration in India or abroad",
+        "scheme_context": "Subsidy on the cost of Patent Registration in India or abroad"
+    },
+    {
+        "source": "Subsidy on the cost of Patent Registration in India or abroad",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Subsidy on the cost of Patent Registration in India or abroad"
+    },
+    {
+        "source": "Subsidy on the cost of Patent Registration in India or abroad",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Manufacturers",
+        "scheme_context": "Subsidy on the cost of Patent Registration in India or abroad"
+    },
+    {
+        "source": "Subsidy on the cost of Patent Registration in India or abroad",
+        "relationship": "COVERS_COST",
+        "target": "50% on the cost of filing Patent Registration application",
+        "scheme_context": "Subsidy on the cost of Patent Registration in India or abroad"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy on the cost of Patent Registration in India or abroad",
+        "scheme_context": "Subsidy on the cost of Patent Registration in India or abroad"
+    },
+    {
+        "source": "Subsidy on the cost of Patent Registration in India or abroad",
+        "relationship": "VALIDITY_PERIOD",
+        "target": "Within 6 months from the date of receipt of Patent Registration",
+        "scheme_context": "Subsidy on the cost of Patent Registration in India or abroad"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Organizing Block Demonstration",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Organizing Block Demonstration",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Farmers",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE",
+        "target": "50% subsidy on the cost of inputs",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE",
+        "target": "Rs.2000/- whichever is less",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Pulses crop",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Organizing Block Demonstration"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+        "scheme_context": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+    },
+    {
+        "source": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+    },
+    {
+        "source": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+        "relationship": "BENEFITS",
+        "target": "Incentives",
+        "scheme_context": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+    },
+    {
+        "source": "Incentives",
+        "relationship": "QUANTUM",
+        "target": "30% of the area",
+        "scheme_context": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+    },
+    {
+        "source": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Manufacturers",
+        "scheme_context": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "APPLY_TO",
+        "target": "SIDCO",
+        "scheme_context": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+        "scheme_context": "Reimbursement of hall rent for conducting exhibition by MSME Association"
+    },
+    {
+        "source": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Reimbursement of hall rent for conducting exhibition by MSME Association"
+    },
+    {
+        "source": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Reimbursement of hall rent for conducting exhibition by MSME Association"
+    },
+    {
+        "source": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Manufacturers",
+        "scheme_context": "Reimbursement of hall rent for conducting exhibition by MSME Association"
+    },
+    {
+        "source": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+        "relationship": "FUNDING_PATTERN",
+        "target": "50% on hall rent",
+        "scheme_context": "Reimbursement of hall rent for conducting exhibition by MSME Association"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "OBTAINED_UNDER",
+        "target": "NEF scheme of TIIC",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "NEF scheme of TIIC",
+        "relationship": "RENAMED_AS",
+        "target": "Micro/Small Enterprises Funding Scheme",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "SPONSORED_BY",
+        "target": "State",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "3% of the interest on term loan",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "Beneficiaries",
+        "relationship": "INCLUDES",
+        "target": "Manufacturers",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "How To avail",
+        "relationship": "PROCEDURE",
+        "target": "On quarterly basis through the respective financial institutions",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "APPLIES_TO",
+        "target": "Anywhere in the State",
+        "scheme_context": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+    },
+    {
+        "source": "Low Tension power tariff subsidy",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Low Tension power tariff subsidy",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Low Tension power tariff subsidy",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Manufacturers",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Low Tension power tariff subsidy",
+        "relationship": "COVERS",
+        "target": "251 industrially backward blocks",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Low Tension power tariff subsidy",
+        "relationship": "COVERS",
+        "target": "Industrial Estates promoted by the Government",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Low Tension power tariff subsidy",
+        "relationship": "COVERS",
+        "target": "Agro based enterprises",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Low Tension power tariff subsidy",
+        "relationship": "VALIDITY_PERIOD",
+        "target": "36 months",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Low Tension power tariff subsidy",
+        "relationship": "FUNDING_PATTERN",
+        "target": "20% on power consumption charges",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Eligibility Certificate (EC)",
+        "relationship": "ISSUED_WITHIN",
+        "target": "three months from the date of commencement of production or date of power connection",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "First claim",
+        "relationship": "SUBMITTED_WITHIN",
+        "target": "30 days from the date of issue of EC",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Subsequent claims",
+        "relationship": "SUBMITTED_ONCE_IN",
+        "target": "six months",
+        "scheme_context": "Low Tension power tariff subsidy"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+        "scheme_context": "Subsidy on the cost of Trade Mark Registration in India or abroad"
+    },
+    {
+        "source": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Subsidy on the cost of Trade Mark Registration in India or abroad"
+    },
+    {
+        "source": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Manufacturers",
+        "scheme_context": "Subsidy on the cost of Trade Mark Registration in India or abroad"
+    },
+    {
+        "source": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+        "relationship": "COVERS_COST",
+        "target": "50% on the cost of filing Trade Mark Registration application",
+        "scheme_context": "Subsidy on the cost of Trade Mark Registration in India or abroad"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+        "scheme_context": "Subsidy on the cost of Trade Mark Registration in India or abroad"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "BENEFITS",
+        "target": "Grants",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "ASSISTANCE_AMOUNT",
+        "target": "Rs.5000 per group",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "ASSISTANCE_FOR",
+        "target": "purchase of office equipments",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "ASSISTANCE_FOR",
+        "target": "purchase of technical bulletins",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "ASSISTANCE_FOR",
+        "target": "setting up of Library",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "TRAINING_COST",
+        "target": "Rs.4000 per group",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "ISSUE_OF",
+        "target": "ID cards",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "COST_FOR_MEETING",
+        "target": "Rs.20,000 per meeting",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "ELIGIBLE_BENEFICIARIES",
+        "target": "Farmers",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "APPLICATION_SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "APPLICATION_SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "APPLICATION_SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Farmers Interest Group (FIG)",
+        "relationship": "APPLICATION_SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Farmers Interest Group  (FIG)"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Pipes carrying water from source to field",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Pipes carrying water from source to field",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "COVERS",
+        "target": "50% cost or Rs.15000 for water carrying pipes upto 800m",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Pipes carrying water from source to field",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Pipes carrying water from source to field",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "TARGETED_FLOW",
+        "target": "24% flow to SC/ST farmers",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "TARGETED_FLOW",
+        "target": "20% flow to women farmers/women groups",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Pipes carrying water  from source to field"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "OBTAINED_FOR",
+        "target": "Technology upgradation / modernisation schemes",
+        "scheme_context": "Term loan obtained for Technology upgradation / modernisation schemes"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Term loan obtained for Technology upgradation / modernisation schemes",
+        "scheme_context": "Term loan obtained for Technology upgradation / modernisation schemes"
+    },
+    {
+        "source": "Department",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Term loan obtained for Technology upgradation / modernisation schemes"
+    },
+    {
+        "source": "3% of the interest",
+        "relationship": "FUNDING_PATTERN",
+        "target": "term loan",
+        "scheme_context": "Term loan obtained for Technology upgradation / modernisation schemes"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "BENEFICIARIES_OF",
+        "target": "Term loan obtained for Technology upgradation / modernisation schemes",
+        "scheme_context": "Term loan obtained for Technology upgradation / modernisation schemes"
+    },
+    {
+        "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+        "relationship": "AVAILABILITY",
+        "target": "On quarterly basis through the respective financial institutions",
+        "scheme_context": "Term loan obtained for Technology upgradation / modernisation schemes"
+    },
+    {
+        "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Term loan obtained for Technology upgradation / modernisation schemes"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Livelihood activities for asset less persons",
+        "scheme_context": "Livelihood activities for asset less persons - Sponsored By State Govt"
+    },
+    {
+        "source": "Livelihood activities for asset less persons",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Loan assistance to Income Generation activities",
+        "scheme_context": "Livelihood activities for asset less persons - Sponsored By State Govt"
+    },
+    {
+        "source": "Livelihood activities for asset less persons",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Revolving Fund to Self Help Groups",
+        "scheme_context": "Livelihood activities for asset less persons - Sponsored By State Govt"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "BENEFICIARIES_OF",
+        "target": "Livelihood activities for asset less persons",
+        "scheme_context": "Livelihood activities for asset less persons - Sponsored By State Govt"
+    },
+    {
+        "source": "Department of Agriculture - Farmers Welfare",
+        "relationship": "MANAGED_BY",
+        "target": "Livelihood activities for asset less persons",
+        "scheme_context": "Livelihood activities for asset less persons - Sponsored By State Govt"
+    },
+    {
+        "source": "Chairman / District Collector",
+        "relationship": "HOW_TO_AVAIL",
+        "target": "Livelihood activities for asset less persons",
+        "scheme_context": "Livelihood activities for asset less persons - Sponsored By State Govt"
+    },
+    {
+        "source": "Project Officer / Joint Director of Agriculture",
+        "relationship": "HOW_TO_AVAIL",
+        "target": "Livelihood activities for asset less persons",
+        "scheme_context": "Livelihood activities for asset less persons - Sponsored By State Govt"
+    },
+    {
+        "source": "Chief Executive Officer",
+        "relationship": "HOW_TO_AVAIL",
+        "target": "Livelihood activities for asset less persons",
+        "scheme_context": "Livelihood activities for asset less persons - Sponsored By State Govt"
+    },
+    {
+        "source": "Skill Development Training Schemes",
+        "relationship": "ASSOCIATED_WITH",
+        "target": "Skill Upgradation Training Schemes",
+        "scheme_context": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    },
+    {
+        "source": "Skill Development Training Schemes",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    },
+    {
+        "source": "Skill Development Training Schemes",
+        "relationship": "BENEFITS",
+        "target": "Educated unemployed youth",
+        "scheme_context": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    },
+    {
+        "source": "Skill Upgradation Training Schemes",
+        "relationship": "BENEFITS",
+        "target": "Existing employees of Micro, Small and Medium Manufacturing Enterprises",
+        "scheme_context": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    },
+    {
+        "source": "Skill Development Training Schemes",
+        "relationship": "FUNDING_PATTERN",
+        "target": "Reimbursement upto 50% of the tuition fees",
+        "scheme_context": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    },
+    {
+        "source": "Beneficiaries",
+        "relationship": "INCLUDES",
+        "target": "Manufacturers",
+        "scheme_context": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    },
+    {
+        "source": "Skill Development Training Schemes",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    },
+    {
+        "source": "Skill Upgradation Training Schemes",
+        "relationship": "MANAGED_BY",
+        "target": "Agriculture - Farmers Welfare Department",
+        "scheme_context": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+    },
+    {
+        "source": "Micro Nutrient spray",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Micro Nutrient spray",
+        "relationship": "BENEFITS",
+        "target": "Farmers",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Micro Nutrient spray",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "AMOUNT",
+        "target": "50% or Rs.70/- per ha whichever is less",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Micro Nutrient spray",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Micro Nutrient spray",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Micro Nutrient spray",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "TARGET_FLOW",
+        "target": "24% flow to SC/ST farmers",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "TARGET_FLOW",
+        "target": "20% flow to women farmers/women groups",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Micro Nutrient spray"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "OBTAINED_UNDER",
+        "target": "Credit Guarantee Fund Trust Scheme",
+        "scheme_context": "Term loan obtained under Credit Guarantee Fund Trust Scheme"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Credit Guarantee Fund Trust Scheme",
+        "scheme_context": "Term loan obtained under Credit Guarantee Fund Trust Scheme"
+    },
+    {
+        "source": "Credit Guarantee Fund Trust Scheme",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "3% of the interest on term loan",
+        "scheme_context": "Term loan obtained under Credit Guarantee Fund Trust Scheme"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "BENEFICIARIES_OF",
+        "target": "Credit Guarantee Fund Trust Scheme",
+        "scheme_context": "Term loan obtained under Credit Guarantee Fund Trust Scheme"
+    },
+    {
+        "source": "Credit Guarantee Fund Trust Scheme",
+        "relationship": "AVAIL_THROUGH",
+        "target": "respective financial institutions",
+        "scheme_context": "Term loan obtained under Credit Guarantee Fund Trust Scheme"
+    },
+    {
+        "source": "Credit Guarantee Fund Trust Scheme",
+        "relationship": "VALIDITY",
+        "target": "Introduced On",
+        "scheme_context": "Term loan obtained under Credit Guarantee Fund Trust Scheme"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Grants",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+        "relationship": "FUNDED_BY",
+        "target": "Rs.1,12,500 per batch of 50 farmers for 3 days",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "TARGETED_FLOW",
+        "target": "24% flow to SC/ST farmers",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "TARGETED_FLOW",
+        "target": "20% flow to women farmers/women groups",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Visit of Contract Farming  farmers to the Research  Stations in Karnataka"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "OBTAINED_FOR",
+        "target": "ISO Certification/R&D",
+        "scheme_context": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "UNDER",
+        "target": "NSICTANSIDCO Consortium",
+        "scheme_context": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "State",
+        "scheme_context": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "HAS_INTEREST_RATE",
+        "target": "3%",
+        "scheme_context": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "BENEFICIARIES_OF",
+        "target": "Term loan",
+        "scheme_context": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    },
+    {
+        "source": "Term loan",
+        "relationship": "AVAILABILITY",
+        "target": "On quarterly basis through the respective financial institutions",
+        "scheme_context": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "INTRODUCED_ON",
+        "target": "Validity of the Scheme",
+        "scheme_context": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+    },
+    {
+        "source": "Integrated Pest Management Demonstration cum Training",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Integrated Pest Management Demonstration cum Training",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Grants",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Integrated Pest Management Demonstration cum Training",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Farmers",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "RECEIVE",
+        "target": "Rs.17000",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Integrated Pest Management Demonstration cum Training",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Application",
+        "relationship": "SUBMITTED_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Integrated Pest Management Demonstration cum Training",
+        "relationship": "INTRODUCED_ON",
+        "target": "Not specified",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Integrated Pest Management Demonstration cum Training",
+        "relationship": "COVERS_AREA",
+        "target": "40 Ha",
+        "scheme_context": "Integrated Pest  Management Demonstration  cum Training"
+    },
+    {
+        "source": "Government of Tamil Nadu",
+        "relationship": "SPONSORED_BY",
+        "target": "Stamp duty exemption on mortgaged and pledged documents",
+        "scheme_context": "Stamp duty exemption on mortgaged and pledged documents"
+    },
+    {
+        "source": "Stamp duty exemption on mortgaged and pledged documents",
+        "relationship": "MANAGED_BY",
+        "target": "Department of Agriculture - Farmers Welfare",
+        "scheme_context": "Stamp duty exemption on mortgaged and pledged documents"
+    },
+    {
+        "source": "Stamp duty exemption on mortgaged and pledged documents",
+        "relationship": "BENEFITS",
+        "target": "Incentives",
+        "scheme_context": "Stamp duty exemption on mortgaged and pledged documents"
+    },
+    {
+        "source": "Manufacturers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Stamp duty exemption on mortgaged and pledged documents",
+        "scheme_context": "Stamp duty exemption on mortgaged and pledged documents"
+    },
+    {
+        "source": "Eligibility Certificate (EC)",
+        "relationship": "REQUIRED_FOR",
+        "target": "Stamp duty exemption on mortgaged and pledged documents",
+        "scheme_context": "Stamp duty exemption on mortgaged and pledged documents"
+    },
+    {
+        "source": "Subsidy claims",
+        "relationship": "SUBMITTED_WITHIN",
+        "target": "30 days from the date of issue of EC",
+        "scheme_context": "Stamp duty exemption on mortgaged and pledged documents"
+    },
+    {
+        "source": "Tamil Nadu Generation and Distribution Corporation Limited",
+        "relationship": "ISSUES_BILLS_FOR",
+        "target": "Subsidy claims",
+        "scheme_context": "Stamp duty exemption on mortgaged and pledged documents"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Distribution of Gypsum - Oil Seeds",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Distribution of Gypsum - Oil Seeds",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Distribution of Gypsum - Oil Seeds",
+        "relationship": "PROVIDES_BENEFIT",
+        "target": "Subsidy",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "COST_COVERED",
+        "target": "50% of the cost of material plus transport limited to Rs. 750/- per ha",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Agricultural officer at the Village Level",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Assistant Director of Agriculture at the Block Level",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "SUBMIT_APPLICATION_TO",
+        "target": "Joint Director of Agriculture at the District Level",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "PRODUCE_AND_SUPPLY",
+        "target": "Foundation and Certified Class seeds",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Foundation and Certified Class seeds",
+        "relationship": "ELIGIBILITY_CRITERIA",
+        "target": "Distribution of Gypsum - Oil Seeds",
+        "scheme_context": "Distribution of Gypsum - Oil Seeds"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "ELIGIBLE_FOR",
+        "target": "Subsidy",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Production of Certified Seeds of Maize",
+        "relationship": "SPONSORED_BY",
+        "target": "Government of Tamil Nadu",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Subsidy",
+        "relationship": "FUNDED_BY",
+        "target": "Rs.1000/- per Quintal",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Farmers",
+        "relationship": "PREFERENCE_GIVEN_TO",
+        "target": "Small/Marginal farmers",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Coimbatore",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Dindigul",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Erode",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Dharmapuri",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Krishnagiri",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Namakkal",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Perambalur",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Virudhunagar",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Theni",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Villupuram",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Vellore",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Salem",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Pudukkottai",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Madurai",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Sivagangai",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Trichy",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Tirunelveli",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "VALID_IN",
+        "target": "Thoothukudi",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "ALLOCATES_FLOW_TO",
+        "target": "24% to SC/ST farmers",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    },
+    {
+        "source": "Scheme",
+        "relationship": "ALLOCATES_FLOW_TO",
+        "target": "20% to women farmers/women groups",
+        "scheme_context": "Production of Certified  Seeds of Maize"
+    }
+]
